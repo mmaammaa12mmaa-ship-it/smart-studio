@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1e2124">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="استوديو ذكي">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="robots" content="noindex">
+<title>لوحة التحكم | استوديو ذكي</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="top"><div class="w"><nav><a class="logo" href="/app.html"><img src="/img/logo.svg" alt="">لوحة التحكم</a><div class="sp"><a class="btn o s" href="/app.html">الاستوديو</a></div></nav></div></header>
+<section>
+ <div class="w">
+  <div class="stats" id="stats"></div>
+  <h2>آخر المدفوعات</h2>
+  <div class="card scroll"><table><thead><tr><th>التاريخ</th><th>العميل</th><th>الباقة</th><th>المبلغ</th></tr></thead><tbody id="pay"></tbody></table></div>
+  <h2>طلبات سحب العمولات</h2>
+  <div class="card scroll"><table><thead><tr><th>التاريخ</th><th>المسوّق</th><th>المبلغ</th><th>الطريقة والحساب</th><th>الحالة</th><th>إجراء</th></tr></thead><tbody id="payouts"></tbody></table></div>
+  <div class="msg" id="amsg" role="alert"></div>
+  <h2>المسوّقون</h2>
+  <div class="card">
+   <form class="codeform" id="cf" novalidate>
+    <label>إيميل المؤثر<input id="cfEmail" type="email" autocomplete="off"></label>
+    <label>رمز مخصص<input id="cfCode" placeholder="مثل AHMED" autocomplete="off"></label>
+    <button class="btn" type="submit">حفظ الرمز</button>
+   </form>
+   <div class="msg" id="cfmsg" role="status"></div>
+  </div>
+  <div class="card scroll"><table><thead><tr><th>الاسم</th><th>الإيميل</th><th>الرمز</th><th>زيارات</th><th>تسجيلات</th><th>العمولات</th></tr></thead><tbody id="affs"></tbody></table></div>
+  <h2>آخر العملاء</h2>
+  <div class="card scroll"><table><thead><tr><th>الاسم</th><th>الإيميل</th><th>الرصيد</th><th>التسجيل</th></tr></thead><tbody id="users"></tbody></table></div>
+ </div>
+</section>
+<script type="module" src="/js/admin.js"></script>
+<script type="module" src="/js/pwa.js"></script>
+</body>
+</html>

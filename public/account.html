@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1e2124">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<title>حسابي | استوديو ذكي</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="top"><div class="w"><nav><a class="logo" href="/"><img src="/img/logo.svg" alt="">استوديو ذكي</a><div class="sp"><a class="btn o s" href="/app.html">الاستوديو</a></div></nav></div></header>
+<section><div class="w doc">
+ <h2>حسابي</h2>
+ <div class="card" id="info"><p class="mut">جارٍ التحميل…</p></div>
+ <div class="card">
+  <h3>تغيير كلمة المرور</h3>
+  <form id="cf" class="stackf" novalidate>
+   <label>كلمة المرور الحالية<input id="cur" type="password" autocomplete="current-password"></label>
+   <label>كلمة المرور الجديدة<input id="np" type="password" autocomplete="new-password" minlength="8"></label>
+   <button class="btn" type="submit">غيّر كلمة المرور</button>
+   <div class="msg" id="cmsg" role="status"></div>
+  </form>
+ </div>
+ <div class="card danger">
+  <h3>حذف الحساب</h3>
+  <p>عند حذف حسابك نحذف فوراً: اسمك وبريدك وكل صورك وفيديوهاتك وطلباتك، ونلغي أي اشتراك فعّال مدفوع عبر الموقع. الرصيد المتبقي وعمولات التسويق غير المسحوبة تُلغى ولا يمكن استرجاعها.</p>
+  <p class="mut">إذا اشتركت من داخل تطبيق الآيفون أو الأندرويد، ألغِ الاشتراك أيضاً من إعدادات اشتراكات Apple أو Google Play، لأننا لا نستطيع إلغاءه من جهتنا.</p>
+  <form id="df" novalidate>
+   <label>اكتب كلمة المرور للتأكيد<input id="dpass" type="password" autocomplete="current-password"></label>
+   <label class="check"><input type="checkbox" id="dsure"> فهمت أن الحذف نهائي ولا يمكن التراجع عنه</label>
+   <button class="btn red" id="dbtn" type="submit" disabled>احذف حسابي نهائياً</button>
+   <div class="msg" id="dmsg" role="alert"></div>
+  </form>
+ </div>
+ <p class="mut">ما عندك حساب مفتوح؟ <a href="/login.html">سجّل دخولك</a> أولاً، ثم ارجع لهذه الصفحة.</p>
+</div></section>
+<script type="module" src="/js/account.js"></script>
+<footer><div class="w"><a href="/privacy.html">سياسة الخصوصية</a> · <a href="/terms.html">شروط الاستخدام</a> · <a href="/account.html">حذف الحساب</a></div></footer>
+<script type="module" src="/js/pwa.js"></script>
+</body>
+</html>

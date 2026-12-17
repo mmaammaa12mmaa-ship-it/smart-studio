@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1e2124">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="استوديو ذكي">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<title>الاستوديو | استوديو ذكي</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="banner hide" id="banner"></div>
+<div class="vbar hide" id="vbar"><span>أكّد إيميلك لتحصل على معايناتك المجانية. أرسلنا لك رابطاً.</span> <button class="btn s" id="resend" type="button">أعد الإرسال</button></div>
+<header class="top">
+ <div class="w">
+  <nav>
+   <a class="logo" href="/"><img src="/img/logo.svg" alt="">استوديو ذكي</a>
+   <div class="sp">
+    <button class="pill" id="creditsBtn" type="button">رصيدك: <b id="credits">…</b></button>
+    <a class="btn o s" href="/affiliate.html">اربح معنا</a>
+    <a class="btn o s" href="/account.html">حسابي</a>
+    <a class="btn s hide" id="adminLink" href="/admin.html">لوحة التحكم</a>
+    <button class="btn o s" id="logout" type="button">خروج</button>
+   </div>
+  </nav>
+ </div>
+</header>
+
+<section>
+ <div class="w studio">
+  <div class="card">
+   <h2>استوديو الإبداع</h2>
+   <div class="chips tools" id="tools" role="tablist" aria-label="الأدوات"></div>
+   <p class="mut" id="toolDesc"></p>
+   <label class="drop" id="drop" for="photo">
+    <img id="preview" class="hide" alt="معاينة الصورة المرفوعة">
+    <span id="dropText">اضغط أو اسحب صورة هنا<br><small class="mut">JPG أو PNG أو WEBP، حتى 10 ميغا</small></span>
+   </label>
+   <input type="file" id="photo" accept="image/jpeg,image/png,image/webp" class="hide">
+   <div id="box-edit" class="box-tool">
+   <h3>شنو بالصورة؟</h3>
+   <div class="seg chips" id="subj"></div>
+   <h3>ستايلات مختارة</h3>
+   <div class="chips" id="featured"></div>
+   <h3>مكتبة الستايلات <small class="mut" id="libCount"></small></h3>
+   <div class="pick">
+    <input id="q" type="search" placeholder="ابحث: مطبخ، دبي، ثلج، مكتب…" autocomplete="off">
+    <select id="grp" aria-label="القسم"></select>
+   </div>
+   <div class="chips box" id="scenes"></div>
+   <div id="varWrap" class="hide"><h3>أسلوب التصوير</h3><div class="chips" id="variants"></div></div>
+   <p class="sel" id="sel"></p>
+   </div>
+   <div id="box-create" class="box-tool hide">
+    <label>اكتب وصف الصورة<textarea id="cPrompt" rows="4" maxlength="1500" placeholder="مثال: صورة إعلانية لعطر فاخر على رخام أبيض بإضاءة ذهبية دافئة"></textarea></label>
+    <p class="hint">النتائج أدق إذا كتبت الوصف بالإنجليزي. وتقدر ترفع صورة مرجعية (اختياري) فوق.</p>
+    <h3>المقاس</h3><div class="chips" id="aspects"></div>
+    <label class="check"><input type="checkbox" id="cEnhance" checked> حسّن الوصف تلقائياً لنتيجة أجمل</label>
+   </div>
+   <div id="box-animate" class="box-tool hide">
+    <h3>نوع الحركة</h3><div class="chips" id="motions"></div>
+    <label>تفاصيل إضافية (اختياري)<textarea id="aPrompt" rows="2" maxlength="600" placeholder="مثال: الشعر يتحرك مع الهواء والكاميرا تقترب ببطء"></textarea></label>
+    <h3>المدة</h3><div class="chips seg" id="durations"></div>
+    <label class="check"><input type="checkbox" id="aAudio"> أضف صوتاً ومؤثرات تلقائية</label>
+   </div>
+   <div id="box-upscale" class="box-tool hide">
+    <h3>مقدار التكبير</h3><div class="chips seg" id="scales"></div>
+    <label class="check"><input type="checkbox" id="uFace" checked> تحسين الوجوه</label>
+   </div>
+   <div id="box-removebg" class="box-tool hide">
+    <p class="mut">تطلع النتيجة صورة PNG بخلفية شفافة، تقدر تستخدمها في متجرك أو تصاميمك مباشرة.</p>
+   </div>
+   <label class="check hide" id="consentWrap"><input type="checkbox" id="consent"> أؤكد أن الصورة لي أو عندي موافقة صاحبها، ولن أستخدم النتيجة لتضليل أو إيذاء أحد.</label>
+   <p class="mut" id="tip"></p>
+   <button class="btn" id="gen" type="button" disabled>عدّل الصورة (رصيد واحد)</button>
+   <div class="msg" id="msg" role="alert"></div>
+  </div>
+  <div>
+   <h2>صوري</h2>
+   <div class="gal" id="gal"></div>
+   <p class="mut hide" id="empty">ما عندك صور بعد. ارفع أول صورة وشوف السحر.</p>
+  </div>
+ </div>
+</section>
+
+<div class="sheet hide" id="buy" role="dialog" aria-modal="true" aria-labelledby="buyTitle">
+ <div class="sheet-card">
+  <button class="x" id="buyClose" type="button" aria-label="إغلاق">×</button>
+  <div class="sheet-head"><img id="buyThumb" class="hide" alt=""><div><h2 id="buyTitle">اشحن رصيدك</h2><p class="mut" id="buyWhy"></p></div></div>
+  <div class="grid" id="plans"></div>
+  <p class="mut small">الدفع يتم في صفحة الدفع الآمنة، وبيانات بطاقتك لا تمر على موقعنا.</p>
+ </div>
+</div>
+<script type="module" src="/js/app.js"></script>
+<script type="module" src="/js/pwa.js"></script>
+</body>
+</html>

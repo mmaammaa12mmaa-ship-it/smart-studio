@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1e2124">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<title>اربح معنا | استوديو ذكي</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="top"><div class="w"><nav><a class="logo" href="/app.html"><img src="/img/logo.svg" alt="">استوديو ذكي</a><div class="sp"><a class="btn o s" href="/app.html">الاستوديو</a></div></nav></div></header>
+<section>
+ <div class="w">
+  <h2>اربح معنا</h2>
+  <p class="mut" id="intro"></p>
+
+  <div class="card reflink">
+   <label for="link">رابطك الخاص</label>
+   <div class="row"><input id="link" readonly><button class="btn" id="copy" type="button">نسخ</button></div>
+   <p class="mut">رمزك: <b id="code"></b></p>
+   <div class="msg ok" id="copied" role="status"></div>
+  </div>
+
+  <div class="stats" id="stats"></div>
+
+  <div class="studio aff">
+   <div class="card">
+    <h3>اسحب أرباحك</h3>
+    <p class="mut" id="payNote"></p>
+    <form id="pf" novalidate>
+     <label>طريقة السحب<select id="method"></select></label>
+     <label>بيانات الحساب<textarea id="details" rows="3" maxlength="500" placeholder="مثال: اسم صاحب الحساب + رقم الآيبان، أو رقم المحفظة"></textarea></label>
+     <button class="btn" id="payBtn" type="submit">اطلب السحب</button>
+     <div class="msg" id="pmsg" role="alert"></div>
+    </form>
+   </div>
+   <div class="card">
+    <h3>طلبات السحب</h3>
+    <div class="scroll"><table class="stack"><thead><tr><th>التاريخ</th><th>المبلغ</th><th>الطريقة</th><th>الحالة</th></tr></thead><tbody id="payouts"></tbody></table></div>
+   </div>
+  </div>
+
+  <h3>آخر العمولات</h3>
+  <div class="card scroll"><table class="stack"><thead><tr><th>التاريخ</th><th>العمولة</th><th>الحالة</th></tr></thead><tbody id="comms"></tbody></table></div>
+
+  <h3>الشروط</h3>
+  <ul class="mut terms" id="terms"></ul>
+ </div>
+</section>
+<script type="module" src="/js/affiliate.js"></script>
+<script type="module" src="/js/pwa.js"></script>
+</body>
+</html>

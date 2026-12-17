@@ -1,0 +1,26 @@
+{
+  "name": "smart-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "استوديو ذكي: صور احترافية بالذكاء الاصطناعي مع دفع واشتراكات",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file=.env src/server.js",
+    "dev": "node --env-file=.env --watch src/server.js",
+    "make-admin": "node --env-file=.env scripts/make-admin.js",
+    "make-demo": "node --env-file=.env scripts/make-demo.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "multer": "^2.0.2",
+    "nodemailer": "^7.0.0",
+    "sharp": "^0.34.4",
+    "stripe": "^19.1.0"
+  }
+}

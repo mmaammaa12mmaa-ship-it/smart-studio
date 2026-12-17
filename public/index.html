@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1e2124">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="استوديو ذكي">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<title>استوديو ذكي | صور احترافية بالذكاء الاصطناعي</title>
+<meta name="description" content="حوّل صور الموبايل إلى صور استوديو احترافية خلال دقائق: صور شخصية، منتجات، وصور موظفين للشركات.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="top">
+ <div class="w">
+  <nav>
+   <a class="logo" href="/"><img src="/img/logo.svg" alt="">استوديو ذكي</a>
+   <div class="sp"><a class="btn o s" href="/login.html">دخول</a><a class="btn s" href="/login.html#register">ابدأ مجاناً</a></div>
+  </nav>
+  <div class="hero">
+   <div>
+    <h1>صورك من الموبايل… بجودة استوديو خلال دقائق</h1>
+    <p>ارفع صورة، اختار الستايل، والذكاء الاصطناعي يسوي الباقي: صور شخصية للسيرة الذاتية، صور منتجات لمتجرك، وصور موحدة لموظفي شركتك. بستايلات تناسبنا: حجاب، عباية، دشداشة، رسمي.</p>
+    <a class="btn" href="/login.html#register">جرّب الآن</a>
+   </div>
+   <div class="demo" id="demo" aria-roledescription="عرض متحرك" aria-label="مثال: صورة واحدة تتحول لستايلات مختلفة">
+ <svg class="main" viewBox="0 0 400 500" role="img" aria-labelledby="demoTag">
+  <defs>
+   <filter id="dof" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="2.4"/></filter>
+   <filter id="dof2" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="1.2"/></filter>
+   <filter id="dull" x="-5%" y="-5%" width="110%" height="110%"><feColorMatrix type="saturate" values=".3"/><feComponentTransfer><feFuncR type="linear" slope=".85" intercept=".06"/><feFuncG type="linear" slope=".85" intercept=".06"/><feFuncB type="linear" slope=".85" intercept=".06"/></feComponentTransfer><feGaussianBlur stdDeviation=".7"/></filter>
+   <radialGradient id="vig" cx="50%" cy="42%" r="70%"><stop offset="0" stop-color="#7a838a"/><stop offset="1" stop-color="#4d555a"/></radialGradient>
+   <radialGradient id="spot" cx="50%" cy="55%" r="45%"><stop offset="0" stop-color="#5a524b"/><stop offset="1" stop-color="#2a2623"/></radialGradient>
+   <pattern id="shem" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#f4f1ec"/><path d="M0 0h7v7H0zM7 7h7v7H7z" fill="#b8312f" opacity=".85"/></pattern>
+   <pattern id="lit" width="12" height="14" patternUnits="userSpaceOnUse"><rect width="12" height="14" fill="#263241"/><rect x="3" y="3" width="4" height="5" fill="#e3c07f" opacity=".75"/></pattern>
+
+   <!-- ===== الخلفيات ===== -->
+   <g id="bg-office"><g filter="url(#dof)">
+    <rect width="400" height="500" fill="#d9d3c9"/>
+    <rect x="20" y="40" width="110" height="250" fill="#b9c6ce"/><rect x="145" y="40" width="110" height="250" fill="#c3ced5"/><rect x="270" y="40" width="110" height="250" fill="#b9c6ce"/>
+    <path d="M75 40v250M200 40v250M325 40v250M20 165h360" stroke="#e8e4dd" stroke-width="5"/>
+    <rect y="430" width="400" height="70" fill="#b8ab99"/><rect x="250" y="360" width="150" height="70" fill="#8f7a64"/>
+    <rect x="34" y="350" width="40" height="80" fill="#6f655b"/><ellipse cx="54" cy="330" rx="34" ry="44" fill="#5f7a55"/><ellipse cx="38" cy="300" rx="20" ry="30" fill="#6d8a62"/>
+   </g></g>
+   <g id="bg-studio"><rect width="400" height="500" fill="url(#vig)"/></g>
+   <g id="bg-dubai"><g filter="url(#dof2)">
+    <rect width="400" height="500" fill="#1a2330"/>
+    <circle cx="70" cy="70" r="1.4" fill="#cfd8e3"/><circle cx="330" cy="50" r="1.2" fill="#cfd8e3"/><circle cx="260" cy="95" r="1" fill="#cfd8e3"/>
+    <rect x="10" y="250" width="50" height="250" fill="url(#lit)"/><rect x="70" y="200" width="45" height="300" fill="url(#lit)"/><rect x="290" y="220" width="45" height="280" fill="url(#lit)"/><rect x="345" y="270" width="55" height="230" fill="url(#lit)"/>
+    <path d="M178 500V200l10-60 6-80 6 80 10 60v300z" fill="url(#lit)"/>
+    <rect y="440" width="400" height="60" fill="#121820"/>
+   </g></g>
+   <g id="bg-kitchen"><g filter="url(#dof)">
+    <rect width="400" height="500" fill="#ece8e1"/>
+    <rect x="10" y="30" width="380" height="150" fill="#f8f6f2"/><path d="M105 30v150M200 30v150M295 30v150" stroke="#dcd6cc" stroke-width="3"/>
+    <path d="M120 0v60M280 0v60" stroke="#6b645c" stroke-width="2"/><ellipse cx="120" cy="70" rx="22" ry="14" fill="#e3cf9f"/><ellipse cx="280" cy="70" rx="22" ry="14" fill="#e3cf9f"/>
+    <rect y="395" width="400" height="105" fill="#e1ddd6"/><path d="M20 420c60 10 90-6 150 8M210 450c50-12 110 10 170-4" stroke="#bdb5a9" stroke-width="2" fill="none"/>
+    <rect y="390" width="400" height="8" fill="#cfc8bd"/>
+   </g></g>
+   <g id="bg-marble">
+    <rect width="400" height="500" fill="url(#spot)"/>
+    <rect y="400" width="400" height="100" fill="#ebe7e1"/><path d="M0 430c80-14 120 18 200 4s130 14 200-6M40 480c70-20 150 10 230-8" stroke="#c9c2b6" stroke-width="2" fill="none"/>
+    <rect y="398" width="400" height="4" fill="#b89552"/>
+   </g>
+   <g id="bg-desert">
+    <rect width="400" height="500" fill="#d3e0e7"/><circle cx="320" cy="110" r="34" fill="#f3ead6"/>
+    <path d="M0 330c70-40 140-30 210-6s130 10 190-14v190H0z" fill="#d6b88a"/><path d="M0 370c90-26 170-10 260 4s100-4 140-10v136H0z" fill="#c9a777"/>
+    <rect y="395" width="400" height="70" fill="#6c6964"/><path d="M0 430h400" stroke="#e9e2d2" stroke-width="4" stroke-dasharray="26 22"/>
+    <rect y="465" width="400" height="35" fill="#c9a777"/>
+   </g>
+   <g id="bg-dull"><rect width="400" height="500" fill="#8c867e"/><rect y="320" width="400" height="180" fill="#757069"/><rect x="250" y="30" width="110" height="160" fill="#a29c94"/></g>
+
+   <!-- ===== الوجه المشترك ===== -->
+   <g id="face">
+    <rect x="178" y="290" width="44" height="70" rx="16" fill="#b88f74"/>
+    <ellipse cx="200" cy="245" rx="56" ry="68" fill="#c49c80"/>
+    <ellipse cx="226" cy="252" rx="26" ry="58" fill="#8a5c44" opacity=".16"/>
+    <ellipse cx="200" cy="300" rx="34" ry="10" fill="#8a5c44" opacity=".12"/>
+   </g>
+
+   <!-- ===== الأشخاص ===== -->
+   <g id="p-suit">
+    <path d="M50 500c10-95 70-135 150-140 80 5 140 45 150 140z" fill="#25303c"/>
+    <path d="M168 360l32 86 32-86z" fill="#f1efe9"/><path d="M194 372h12l5 70-11 16-11-16z" fill="#5e2f2c"/>
+    <path d="M168 360l32 86-48-22-14-50z" fill="#1c252f"/><path d="M232 360l-32 86 48-22 14-50z" fill="#1c252f"/>
+    <use href="#face"/>
+    <ellipse cx="143" cy="250" rx="9" ry="16" fill="#b88f74"/><ellipse cx="257" cy="250" rx="9" ry="16" fill="#b88f74"/>
+    <path d="M142 236c-2-58 30-74 58-74s60 16 58 74c-8-26-28-38-58-38s-50 12-58 38z" fill="#2a231f"/>
+   </g>
+   <g id="p-hijab">
+    <path d="M50 500c10-95 70-135 150-140 80 5 140 45 150 140z" fill="#cbbca9"/>
+    <path d="M112 372q88 100 176 0l-8-24H120z" fill="#76655e"/>
+    <path d="M128 250c0-74 36-92 72-92s72 18 72 92c0 50-10 84 30 122H98c40-38 30-72 30-122z" fill="#7d6b63"/>
+    <path d="M150 250c0-60 22-78 50-78" stroke="#8d7b72" stroke-width="6" fill="none" opacity=".6"/>
+    <ellipse cx="200" cy="252" rx="48" ry="60" fill="#c49c80"/><ellipse cx="222" cy="258" rx="22" ry="50" fill="#8a5c44" opacity=".15"/>
+   </g>
+   <g id="p-shemagh">
+    <path d="M50 500c10-95 70-135 150-140 80 5 140 45 150 140z" fill="#f2f0eb"/>
+    <path d="M200 362v138" stroke="#dcd8d0" stroke-width="2"/>
+    <path d="M122 250c0-76 38-96 78-96s78 20 78 96c4 60 10 110 40 150l-60-20c-14-40-20-80-20-110h-76c0 30-6 70-20 110l-60 20c30-40 36-90 40-150z" fill="url(#shem)"/>
+    <ellipse cx="200" cy="254" rx="46" ry="58" fill="#c09479"/><ellipse cx="220" cy="260" rx="22" ry="48" fill="#8a5c44" opacity=".15"/>
+    <path d="M168 285c10 22 54 22 64 0-4 26-20 38-32 38s-28-12-32-38z" fill="#2a231f"/>
+    <ellipse cx="200" cy="176" rx="70" ry="13" fill="none" stroke="#141414" stroke-width="7"/><ellipse cx="200" cy="168" rx="66" ry="11" fill="none" stroke="#141414" stroke-width="6"/>
+   </g>
+   <g id="p-casual-m">
+    <path d="M50 500c10-95 70-135 150-140 80 5 140 45 150 140z" fill="#6f7f8c"/>
+    <path d="M172 360q28 22 56 0" stroke="#5c6b77" stroke-width="6" fill="none"/>
+    <use href="#face"/>
+    <ellipse cx="143" cy="250" rx="9" ry="16" fill="#b88f74"/><ellipse cx="257" cy="250" rx="9" ry="16" fill="#b88f74"/>
+    <path d="M142 236c-2-58 30-74 58-74s60 16 58 74c-8-26-28-38-58-38s-50 12-58 38z" fill="#2a231f"/>
+   </g>
+   <g id="p-casual-f">
+    <path d="M50 500c10-95 70-135 150-140 80 5 140 45 150 140z" fill="#8a8f86"/>
+    <path d="M128 250c0-74 36-92 72-92s72 18 72 92c0 50-10 84 30 122H98c40-38 30-72 30-122z" fill="#3f3a38"/>
+    <ellipse cx="200" cy="252" rx="48" ry="60" fill="#c49c80"/><ellipse cx="222" cy="258" rx="22" ry="50" fill="#8a5c44" opacity=".15"/>
+   </g>
+   <!-- ===== منتج ===== -->
+   <g id="p-perfume">
+    <ellipse cx="200" cy="420" rx="92" ry="12" fill="#000" opacity=".28"/>
+    <rect x="134" y="250" width="132" height="170" rx="16" fill="#c79f62" opacity=".92"/>
+    <rect x="150" y="266" width="14" height="138" rx="7" fill="#fff" opacity=".35"/>
+    <rect x="160" y="312" width="80" height="54" rx="4" fill="#f4efe6"/><path d="M174 332h52M182 346h36" stroke="#6b5a45" stroke-width="3"/>
+    <rect x="182" y="228" width="36" height="26" fill="#b5afa6"/><rect x="166" y="178" width="68" height="54" rx="6" fill="#2a2622"/>
+    <rect x="174" y="186" width="8" height="38" rx="4" fill="#fff" opacity=".18"/>
+   </g>
+   <!-- ===== سيارة ===== -->
+   <g id="p-car">
+    <ellipse cx="205" cy="418" rx="175" ry="12" fill="#000" opacity=".3"/>
+    <path d="M30 405l8-38c6-14 30-20 70-24l48-34c14-10 34-14 64-14h44c26 0 44 6 62 20l34 26c30 4 48 12 56 28l4 36z" fill="#e7e5e1"/>
+    <path d="M160 314c12-8 28-10 52-10h20v42h-108zM246 304h22c20 0 34 6 48 18l18 24h-88z" fill="#5f6f7b"/>
+    <path d="M38 372h330" stroke="#c9c6c0" stroke-width="2"/><path d="M60 385h40M330 380h30" stroke="#b9b5ae" stroke-width="4"/>
+    <circle cx="110" cy="405" r="32" fill="#1b1b1b"/><circle cx="110" cy="405" r="15" fill="#a9aeb2"/>
+    <circle cx="300" cy="405" r="32" fill="#1b1b1b"/><circle cx="300" cy="405" r="15" fill="#a9aeb2"/>
+   </g>
+  </defs>
+
+  <g class="frame on"><use href="#bg-office"/><use href="#p-suit"/></g>
+  <g class="frame"><use href="#bg-studio"/><use href="#p-hijab"/></g>
+  <g class="frame"><use href="#bg-dubai"/><use href="#p-shemagh"/></g>
+  <g class="frame"><use href="#bg-kitchen"/><use href="#p-hijab"/></g>
+  <g class="frame"><use href="#bg-marble"/><use href="#p-perfume"/></g>
+  <g class="frame"><use href="#bg-desert"/><use href="#p-car"/></g>
+  <rect class="wipe" x="-80" y="0" width="80" height="500" fill="#ffffff"/>
+ </svg>
+
+ <figure class="orig">
+  <svg viewBox="0 0 400 500" aria-hidden="true">
+   <g filter="url(#dull)">
+    <use href="#bg-dull"/>
+    <g class="ofr on"><use href="#p-casual-m"/></g>
+    <g class="ofr"><use href="#p-casual-f"/></g>
+    <g class="ofr"><use href="#p-perfume"/></g>
+    <g class="ofr"><use href="#p-car"/></g>
+   </g>
+  </svg>
+  <figcaption>الأصل</figcaption>
+ </figure>
+ <div class="tag" id="demoTag" aria-live="polite">رسمي ببدلة · مكتب</div>
+ <div class="dots" id="demoDots"></div>
+</div>
+
+  </div>
+ </div>
+</header>
+<section>
+ <div class="w how">
+  <h2>جرّب قبل ما تدفع</h2>
+  <div class="steps3">
+   <div class="card"><b>١</b><h3>ارفع صورتك</h3><p class="mut">من الموبايل أو الكمبيوتر.</p></div>
+   <div class="card"><b>٢</b><h3>اختار الستايل</h3><p class="mut">من آلاف الستايلات، أو اكتب وصفك بنفسك.</p></div>
+   <div class="card"><b>٣</b><h3>شوف النتيجة وبعدها ادفع</h3><p class="mut">معاينة مجانية، وتدفع بس إذا عجبتك وتريد تحمّلها بجودة كاملة.</p></div>
+  </div>
+  <a class="btn" href="/login.html#register">ابدأ مجاناً</a>
+ </div>
+</section>
+<section class="partners">
+ <div class="w">
+  <div>
+   <h2>برنامج الشركاء: اربح من كل مشترك</h2>
+   <p class="mut" id="partnersText">عندك متابعين؟ شارك رابطك الخاص، وخذ عمولة من كل دفعة يدفعها أي شخص يشترك عن طريقك، وتشمل التجديدات الشهرية. تتابع أرباحك وتسحبها من لوحة خاصة بك.</p>
+   <a class="btn" href="/login.html#register">سجّل واحصل على رابطك</a>
+  </div>
+  <div><div class="big" id="partnersRate">20%</div><p class="mut">من قيمة كل اشتراك</p></div>
+ </div>
+</section>
+<footer><div class="w">© استوديو ذكي. صورك تُستخدم فقط لتنفيذ طلبك وتُحذف تلقائياً. · <a href="/privacy.html">سياسة الخصوصية</a> · <a href="/terms.html">شروط الاستخدام</a></div></footer>
+<script type="module" src="/js/home.js"></script>
+<script type="module" src="/js/pwa.js"></script>
+</body>
+</html>
